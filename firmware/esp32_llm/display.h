@@ -2,7 +2,7 @@
 // to the ESP32 itself, no laptop. Two panels supported via DISPLAY_KIND:
 //
 //   DISPLAY_OLED_I2C (default) -- 128x64 I2C mono OLED. 4 wires:
-//     GND->GND, VCC->3V3, SCL->GPIO46, SDA->GPIO18. Set OLED_CONTROLLER to match
+//     GND->GND, VCC->3V3, SCL->GPIO9, SDA->GPIO8. Set OLED_CONTROLLER to match
 //     the panel: 1.3" is usually SH1106, 0.96" usually SSD1306. Wrong choice ->
 //     top row correct, rest noise (SH1106-as-SSD1306) -> flip the define.
 //   DISPLAY_TFT_SPI -- 2.0" 240x320 SPI ST7789 (GMT020-02-7P). Wiring in the TFT
